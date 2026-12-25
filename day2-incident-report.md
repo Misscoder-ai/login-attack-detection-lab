@@ -3,7 +3,7 @@
 > **Practice exercise.** All data below is made up for learning. It is not from a real system.
 
 **Analyst:** Aneeqa
-**Event date in scenario:** 28/12/2026
+**Event date in scenario:** 20/12/2026
 **Verdict:** Suspicious, escalate immediately
 
 ## Summary
